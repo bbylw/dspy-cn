@@ -3,11 +3,11 @@ import { useDocumentScrollProgress, useRevealOnScroll } from "../lib/hooks";
 import { usePageMeta } from "../lib/router";
 import { SiteFooter } from "../components/SiteFooter";
 import { SiteHeader } from "../components/SiteHeader";
+import { SectionRail } from "../components/SectionRail";
 import { ClosingCta } from "../components/landing/ClosingCta";
 import { FieldSection } from "../components/landing/FieldSection";
 import { GepaSection } from "../components/landing/GepaSection";
 import { Hero } from "../components/landing/Hero";
-import { Ledger } from "../components/landing/Ledger";
 import { ModulesMorph } from "../components/landing/ModulesMorph";
 import { OptimizerCompass } from "../components/landing/OptimizerCompass";
 import { Primitives } from "../components/landing/Primitives";
@@ -26,9 +26,9 @@ export function LandingPage() {
   return (
     <div className="landing" ref={rootRef}>
       <SiteHeader />
+      <SectionRail />
       <main id="main">
         <Hero />
-        <Ledger />
         <Primitives />
         <ModulesMorph />
         <GepaSection />

@@ -371,7 +371,7 @@ export function ModulesMorph() {
   };
 
   return (
-    <section className="section morph theme-oxblood" id="modules" aria-labelledby="modules-title">
+    <section className="section morph theme-dark" id="modules" aria-labelledby="modules-title">
       <div className="container">
         <header className="sec-head" data-reveal>
           <span className="sec-head__index">02 / Metamorphosis</span>

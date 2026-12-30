@@ -222,7 +222,7 @@ export function ProgramsGallery() {
   };
 
   return (
-    <section className="section programs" id="programs" aria-labelledby="programs-title">
+    <section className="section programs theme-dark" id="programs" aria-labelledby="programs-title">
       <div className="container">
         <header className="sec-head" data-reveal>
           <span className="sec-head__index">05 / Compositions</span>

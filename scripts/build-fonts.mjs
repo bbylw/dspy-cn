@@ -52,8 +52,7 @@ const faces = [
   { family: "sans", weight: 400, file: "NotoSansCJK-Regular.ttc" },
   { family: "sans", weight: 500, file: "NotoSansCJK-Medium.ttc" },
   { family: "sans", weight: 700, file: "NotoSansCJK-Bold.ttc" },
-  { family: "serif", weight: 600, file: "NotoSerifCJK-SemiBold.ttc" },
-  { family: "serif", weight: 900, file: "NotoSerifCJK-Black.ttc" },
+  { family: "sans", weight: 900, file: "NotoSansCJK-Black.ttc" },
 ];
 
 for (const face of faces) {
@@ -77,12 +76,8 @@ for (const face of faces) {
 
 const latinCopies = [
   [
-    "node_modules/@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2",
-    "newsreader-latin-normal.woff2",
-  ],
-  [
-    "node_modules/@fontsource-variable/newsreader/files/newsreader-latin-wght-italic.woff2",
-    "newsreader-latin-italic.woff2",
+    "node_modules/@fontsource-variable/space-grotesk/files/space-grotesk-latin-wght-normal.woff2",
+    "space-grotesk-latin-normal.woff2",
   ],
   [
     "node_modules/@fontsource-variable/instrument-sans/files/instrument-sans-latin-wght-normal.woff2",

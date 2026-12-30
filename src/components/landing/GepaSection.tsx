@@ -381,7 +381,7 @@ export function GepaLab() {
 
 export function GepaSection() {
   return (
-    <section className="section gepa theme-dark" id="gepa" aria-labelledby="gepa-title">
+    <section className="section gepa" id="gepa" aria-labelledby="gepa-title">
       <div className="container">
         <header className="sec-head" data-reveal>
           <span className="sec-head__index">03 / Reflection</span>

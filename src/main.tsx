@@ -4,6 +4,7 @@ import { App } from "./App";
 import "./styles/base.css";
 import "./styles/chrome.css";
 import "./styles/landing.css";
+import "./styles/landing-sections.css";
 import "./styles/docs.css";
 
 createRoot(document.getElementById("root")!).render(
